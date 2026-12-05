@@ -1,3 +1,32 @@
+## jsk_common_msgs (rolling) - 5.0.3-1
+
+The packages in the `jsk_common_msgs` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling --track rolling jsk_common_msgs` on `Sat, 05 Dec 2026 16:09:49 -0000`
+
+These packages were released:
+- `jsk_common_msgs`
+- `jsk_footstep_msgs`
+- `jsk_gui_msgs`
+- `jsk_hark_msgs`
+- `posedetection_msgs`
+- `speech_recognition_msgs`
+
+Version of package(s) in repository `jsk_common_msgs`:
+
+- upstream repository: https://github.com/jsk-ros-pkg/jsk_common_msgs
+- release repository: https://github.com/ros2-gbp/jsk_common_msgs-release.git
+- rosdistro version: `5.0.2-1`
+- old version: `5.0.2-1`
+- new version: `5.0.3-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## jsk_common_msgs (rolling) - 5.0.2-1
 
 The packages in the `jsk_common_msgs` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling --track rolling --no-pull-request --override-release-repository-url https://github.com/ros2-gbp/jsk_common_msgs-release.git jsk_common_msgs` on `Sat, 07 Nov 2026 15:55:45 -0000`
